@@ -1,0 +1,62 @@
+[
+  {
+    "pattern": "^(\\d+)\\s+files?\\s+changed$",
+    "replacement": "$1 个文件已更改"
+  },
+  {
+    "pattern": "^(\\d+)\\s+steps?\\s+completed$",
+    "replacement": "已完成 $1 步"
+  },
+  {
+    "pattern": "^Step\\s+(\\d+)\\s+of\\s+(\\d+)$",
+    "replacement": "第 $1 / $2 步"
+  },
+  {
+    "pattern": "^(\\d+)\\s*s\\s+ago$",
+    "replacement": "$1 秒前"
+  },
+  {
+    "pattern": "^(\\d+)\\s*m\\s+ago$",
+    "replacement": "$1 分钟前"
+  },
+  {
+    "pattern": "^(\\d+)\\s*h\\s+ago$",
+    "replacement": "$1 小时前"
+  },
+  {
+    "pattern": "^(\\d+)\\s*d\\s+ago$",
+    "replacement": "$1 天前"
+  },
+  {
+    "pattern": "^(\\d+)\\s+minutes?\\s+ago$",
+    "replacement": "$1 分钟前"
+  },
+  {
+    "pattern": "^(\\d+)\\s+hours?\\s+ago$",
+    "replacement": "$1 小时前"
+  },
+  {
+    "pattern": "^(\\d+)\\s+days?\\s+ago$",
+    "replacement": "$1 天前"
+  },
+  {
+    "pattern": "^Allow\\s+(.+?)\\?$",
+    "replacement": "允许 $1？"
+  },
+  {
+    "pattern": "^Connected\\s*·\\s*Direct$",
+    "replacement": "已连接 · 直连"
+  },
+  {
+    "pattern": "^Connected\\s*·\\s*Relay$",
+    "replacement": "已连接 · 中继"
+  },
+  {
+    "pattern": "^(\\d+)\\s+active$",
+    "replacement": "$1 个运行中"
+  },
+  {
+    "pattern": "^(\\d+)\\s+waiting$",
+    "replacement": "$1 个等待中"
+  }
+]

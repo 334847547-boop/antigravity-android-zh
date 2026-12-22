@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Antigravity 汉化助手</string>
+    <string name="app_subtitle">纯离线无障碍悬浮翻译（零联网权限 · 不改官方 APK）</string>
+    <string name="accessibility_service_label">Antigravity 界面中文浮层服务</string>
+    <string name="accessibility_service_description">仅针对 Google Antigravity 原生界面提供离线中文词典悬浮翻译。不会联网，不会读取或上传聊天内容、代码及账号信息。</string>
+
+    <string name="status_running">服务状态：运行中（仅监听 Antigravity）</string>
+    <string name="status_stopped">服务状态：未开启（请先在无障碍设置中启用）</string>
+    <string name="dict_stats_loading">词库加载中…</string>
+    <string name="dict_stats_format">内置静态词条 %1$d 条 · 动态规则 %2$d 条 · 自定义覆盖 %3$d 条</string>
+    <string name="btn_open_accessibility">前往开启无障碍服务</string>
+
+    <string name="switch_enable_translation">启用中文浮层翻译</string>
+    <string name="switch_floating_toggle">在 Antigravity 内显示中/英切换悬浮球</string>
+    <string name="label_display_mode">显示模式</string>
+    <string name="mode_cover">覆盖模式（在英文原位覆盖中文，视觉更简洁）</string>
+    <string name="mode_bilingual">双语角标模式（保留英文原文，在旁显示中文标签）</string>
+
+    <string name="section_custom_override">快速补充自定义词条</string>
+    <string name="hint_source_text">英文原文（如 Review Changes）</string>
+    <string name="hint_target_text">中文译文（留空则屏蔽该词翻译）</string>
+    <string name="btn_save_override">保存并立即生效</string>
+    <string name="toast_source_required">请先填写英文原文</string>
+    <string name="toast_override_blocked">已屏蔽「%1$s」的翻译</string>
+    <string name="toast_override_saved">已保存：%1$s → %2$s</string>
+
+    <string name="switch_collector">开发模式：本地采集未翻译的短 UI 词条</string>
+    <string name="collected_count_format">已采集未翻译短词：%1$d 条</string>
+    <string name="btn_copy_collected">复制 JSON 模板</string>
+    <string name="btn_clear_collected">清空</string>
+    <string name="toast_copied_format">已复制 %1$d 条未翻译词条模板</string>
+    <string name="toast_cleared">已清空采集缓存</string>
+</resources>
